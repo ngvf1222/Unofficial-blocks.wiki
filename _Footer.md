@@ -1,1 +1,1 @@
-<math>\int_{\ }^{\ }wdq</math>
+$\int_{\ }^{\ }wdq$
